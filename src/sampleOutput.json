@@ -1,0 +1,136 @@
+{
+  "status": "ok",
+  "totalResults": 10,
+  "articles": [
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "Mancunian swagger: The city that became an influencer heaven",
+      "description": "Influencers are showing the world why they think Manchester is a great place it is to live.",
+      "url": "https://www.bbc.co.uk/news/articles/cp8p8y937ydo",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1f55/live/e4563460-60c3-11f1-ba0c-494087e54831.jpg",
+      "publishedAt": "2026-07-05T04:37:10.264382Z",
+      "content": "The 25-year-old knew no-one in Manchester beyond a few extended family members and initially planned to stay only temporarily, using it as a base to travel across Europe and explore other parts of th… [+1636 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "Glastonbury for tennis and a special aura - why fans worship Wimbledon",
+      "description": "Devoted fans of the SW19 Championships tell stories of camping in the queue and lifelong friendships.",
+      "url": "https://www.bbc.co.uk/news/articles/ckg54yldw1eo",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d290/live/1b1b1990-70ad-11f1-88b6-991d05fc2cf9.jpg",
+      "publishedAt": "2026-07-05T02:52:16.6133053Z",
+      "content": "Wimbledon, and a mutual love of tennis player Boris Becker, also brought together Jacqueline Webb-Watson and Nicola Dawson, forging a 40-year friendship.\r\nJacqueline, from Loughton in Essex, says her… [+1038 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "Cowboys, fighter jets and US Border Patrol - inside Trump's big recruitment drive",
+      "description": "Space Force and Customs and Border Patrol are using a rodeo as a way to drive up recruitment numbers.",
+      "url": "https://www.bbc.co.uk/news/articles/ce3ex7rnpg6o",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cb10/live/e66eeba0-7803-11f1-b71c-71dc57e03e12.jpg",
+      "publishedAt": "2026-07-05T02:22:19.724054Z",
+      "content": "He finds the sense of patriotism and camaraderie to be attractive, as well as \"trying to make a difference for your own country... and trying to do something yourself\".\r\nThe teen adds that \"most\" of … [+1949 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "Farage denies rules broken after reports benefits from ally were undeclared",
+      "description": "The Sunday Times said the Reform UK leader failed to declare benefits from an ally convicted of fraud in the US.",
+      "url": "https://www.bbc.co.uk/news/articles/cy0424end7vo",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f411/live/716f3cb0-77fe-11f1-9510-1546718f668b.jpg",
+      "publishedAt": "2026-07-05T01:52:22.8181858Z",
+      "content": "Nigel Farage's spokesman has denied fresh allegations the Reform UK leader may have broken parliamentary rules - after reports the MP had failed to declare benefits from an ally convicted of fraud in… [+2877 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "France's far-right leader Marine Le Pen awaits court verdict",
+      "description": "Far-right leader Marine Le Pen is appealing a verdict which found her guilty of misusing EU funds.",
+      "url": "https://www.bbc.co.uk/news/articles/c5yzlwz34p7o",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/799f/live/4ae824d0-76d7-11f1-b508-3b3f1f22a3c1.jpg",
+      "publishedAt": "2026-07-04T23:52:26.6933988Z",
+      "content": "The RN's candidate in the April-May election would automatically become Le Pen's much younger colleague, 30-year-old Jordan Bardella. Polls currently indicate that he too would be favourite in the el… [+2558 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "What Sky buying ITV could mean for your favourite shows",
+      "description": "An announcement is expected imminently on Sky buying ITV's TV and streaming channels.",
+      "url": "https://www.bbc.co.uk/news/articles/c04yx44xq19o",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e7d9/live/21b014a0-779b-11f1-a02d-cbd2f4813818.png",
+      "publishedAt": "2026-07-04T23:52:21.0541833Z",
+      "content": "Of course, at some point Sky could decommission some ITV shows - or renegotiate their contracts. You don't take over another company without believing there are savings to be made (and some are point… [+1684 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "Prince Harry and Meghan: Will they or won't they, and will we care?",
+      "description": "There will be much attention on whether the Duke of Sussex can build bridges with his family.",
+      "url": "https://www.bbc.co.uk/news/articles/c621jwpld8zo",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/cc9d/live/4edceda0-7632-11f1-ac11-19a4319081d7.jpg",
+      "publishedAt": "2026-07-04T23:37:27.1246987Z",
+      "content": "From the Sussex perspective, a picture would be a sign of their legitimacy as part of the family. But you can also imagine Palace officials worrying about how such a photo might be used. They don't w… [+1283 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "Newspaper headlines: 'Kicking up a storm' and 'Burnham plots homes tax raid'",
+      "description": "Logistics surrounding the World Cup match between England and Mexico continue to lead a number of the papers.",
+      "url": "https://www.bbc.co.uk/news/articles/c36y224nyn6o",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/098f/live/05b8fc00-77f8-11f1-8a67-977c9b2091f7.png",
+      "publishedAt": "2026-07-04T23:37:24.8283978Z",
+      "content": "Image caption, The Tony Blair Institute for Global Change has warned Andy Burnham against a capital gains tax rise, according to the Sunday edition of the Telegraph. The paper says the think tank has… [+355 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "Lord Blunkett calls for 'ethical reset' of police leadership",
+      "description": "The former home secretary has co-authored a major report that has found the running of forces in England and Wales needs a \"fundamental overhaul\".",
+      "url": "https://www.bbc.co.uk/news/articles/cy0429yx1k9o",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/66eb/live/5b4cadc0-77d4-11f1-a11a-f7f719b3bf79.jpg",
+      "publishedAt": "2026-07-04T20:07:23.7717875Z",
+      "content": "The police service in England and Wales is \"not good enough\" and its leadership needs an \"ethical reset\", Lord Blunkett has said.\r\nSpeaking exclusively to the BBC ahead of the publication of a major … [+2933 chars]"
+    },
+    {
+      "source": {
+        "id": "bbc-news",
+        "name": "BBC News"
+      },
+      "author": "BBC News",
+      "title": "Ukraine hits major oil terminal in Russia's St Petersburg",
+      "description": "Ukrainian President Volodymyr Zelensky says the target is key infrastructure \"that generates revenue for Russia's war\".",
+      "url": "https://www.bbc.co.uk/news/articles/c8j2vmzxezro",
+      "urlToImage": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/737c/live/fec2f110-779f-11f1-90c7-73fde41eb72e.png",
+      "publishedAt": "2026-07-04T14:37:14.1326336Z",
+      "content": "Zelensky said on Saturday morning that the targets hit in St Petersburg and the surrounding region were about 850km (528 miles) from Ukraine's border.\r\nThe extent of the damage was not immediately cl… [+2554 chars]"
+    }
+  ]
+}
